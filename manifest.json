@@ -1,0 +1,21 @@
+{
+  "source": "https://www.hightopo.com/guide/doc/",
+  "capturedAt": "2026-08-13T10:37:12+0800",
+  "format": {
+    "documents": "Markdown",
+    "index": "JSONL",
+    "rawHtmlSaved": false,
+    "indexBuiltFromMarkdown": true
+  },
+  "pageCountDiscovered": 317,
+  "documentationPageCountDiscovered": 316,
+  "pageCountConverted": 317,
+  "documentationPageCountConverted": 316,
+  "targetPage": "ht.graph3d.Interactor.html",
+  "targetPresentInDiscovery": true,
+  "targetConverted": true,
+  "missing": [],
+  "unexpected": [],
+  "failures": [],
+  "rawHtmlFiles": 0
+}
